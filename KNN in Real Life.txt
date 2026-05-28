@@ -1,0 +1,18 @@
+Explanation (Netflix using KNN) -
+Netflix uses a method similar to K-Nearest Neighbors (KNN) to recommend movies.
+It finds users with similar preferences (neighbors) based on their watch history and ratings. Then it recommends movies that those similar users liked.
+
+Small Similarity Example -
+
+User Ratings Dataset:
+User	Movie A	  Movie B	Movie C
+U1	       5	    4	      0
+U2	       5	    5      	  1
+U3	       1	    2	      5
+
+Finding Similar Users -
+- U1 and U2 have similar ratings → they are neighbors
+- U3 is very different  
+
+Recommendation -
+Since U2 liked Movie C, recommend Movie C to U1

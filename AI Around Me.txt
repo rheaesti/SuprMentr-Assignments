@@ -1,0 +1,39 @@
+1. Google Search
+
+Google uses machine learning to understand the meaning behind your query (not just keywords). Ranking algorithms analyze billions of pages and user behavior to show the most relevant results.
+
+2. YouTube Recommendations
+
+YouTube uses recommendation systems that study your watch history, likes, and watch time. ML models predict which videos you are most likely to click and enjoy.
+
+3. Google Maps
+
+Google Maps uses ML to predict traffic conditions using real-time data from users. It also suggests the fastest route by analyzing past traffic patterns and road conditions.
+
+4. Voice Assistants (Siri / Google Assistant)
+
+These use speech recognition to convert voice to text and NLP to understand meaning. ML models then decide the best response or action based on your command.
+
+5. Gmail Spam Filter
+
+Gmail uses supervised learning models trained on millions of emails. It detects spam by identifying patterns like suspicious links, keywords, and sender behavior.
+
+6. Netflix / Amazon Prime
+
+These platforms use collaborative filtering and ML to recommend content. They compare your behavior with other users to suggest movies or shows you might like.
+
+7. Online Shopping (Amazon / Flipkart)
+
+E-commerce platforms use ML to recommend products based on your searches, clicks, and purchases. They also predict what you might need next.
+
+8. Face Unlock (Smartphone)
+
+Uses computer vision and deep learning models to map facial features. It compares your face with stored data to securely unlock your phone.
+
+9. Chatbots (like ChatGPT)
+
+Chatbots use large language models trained on huge datasets. They predict the next word in a sentence to generate meaningful and human-like responses.
+
+10. Instagram Feed & Ads
+
+Instagram uses ML to rank posts based on your interactions like likes, comments, and time spent. It also shows ads that match your interests.

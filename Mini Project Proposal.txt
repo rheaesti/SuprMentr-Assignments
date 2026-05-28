@@ -1,0 +1,26 @@
+Mini Project Proposal
+
+Project Title: House Price Prediction System
+
+
+Problem Statement -
+Estimating the correct price of a house is challenging as it depends on various factors like area, number of rooms, and location. This project aims to build a machine learning model that predicts house prices based on these features.
+
+Dataset -
+
+The dataset contains information about houses such as:
+* Area (square feet)
+* Number of bedrooms
+* Location (if available)
+* Price (target variable)
+
+This data will be used to train the model and understand how different features affect house prices.
+
+Algorithm -
+The project will use **Linear Regression**, which is suitable for predicting continuous values like house prices. The model learns the relationship between input features and the output price.
+
+Expected Output -
+The system will take inputs like area and number of bedrooms and predict the estimated price of a house. The output will be a numerical value representing the predicted price.
+
+Conclusion -
+This project shows how machine learning can be used in real estate to estimate house prices. It helps in understanding data handling, model training, and prediction.

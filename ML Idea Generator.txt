@@ -1,0 +1,29 @@
+1. College – Student Performance Prediction
+
+Problem: Predict student performance
+Input → Output: Attendance, marks, study hours → Final grade/performance
+
+2. College – Placement Prediction
+
+Problem: Predict if a student will get placed
+Input → Output: Skills, CGPA, projects → Placed / Not placed
+
+3. Healthcare – Disease Prediction
+
+Problem: Predict possible diseases
+Input → Output: Symptoms, age, medical history → Disease type
+
+4. Healthcare – Hospital Readmission
+
+Problem: Predict if a patient will be readmitted
+Input → Output: Patient history, treatment data → Readmission (Yes/No)
+
+5. Shopping – Product Recommendation
+
+Problem: Suggest products to users
+Input → Output: Search history, purchases → Recommended products
+
+6. Shopping – Price Prediction
+
+Problem: Predict product price
+Input → Output: Brand, features, demand → Estimated price

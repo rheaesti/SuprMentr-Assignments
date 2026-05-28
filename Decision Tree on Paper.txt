@@ -1,0 +1,15 @@
+           Weather?
+          /        \
+       Sunny      Rainy
+       /             \
+  Temperature?      Windy?
+   /      \         /     \
+ Hot     Cool     Yes     No
+  |        |        |       |
+ No       Yes      No      Yes
+
+Explanation -
+1) If the weather is sunny and temperature is cool → play outside
+2) If the weather is sunny and temperature is hot → do not play
+3) If the weather is rainy and it is not windy → play
+4) If the weather is rainy and windy → do not play

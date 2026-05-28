@@ -1,0 +1,18 @@
+Features (What the model looks at) -
+1) Presence of keywords like “free”, “win”, “offer”
+2) Number of links in the message
+3) Length of the message
+4) Sender information (unknown or suspicious sender)
+5) Use of special characters or excessive capital letters
+
+Data Needed -
+1) A dataset of emails/messages labeled as spam or not spam
+2) Examples of real spam messages
+3) Examples of normal (non-spam) messages
+4) Large amount of data to improve accuracy
+
+Possible Mistakes -
+1) False Positive: Normal message marked as spam
+2) False Negative: Spam message marked as normal
+3) Model may fail with new types of spam
+4) Short messages may be hard to classify correctly

@@ -1,0 +1,42 @@
+20 Messy Sentences -
+Heyyy brooo 😂 what r u doing???
+I luv this movie sooo much!!! ❤️
+Gonna b late tmrw 😅
+This is amazng!!! 😍
+Plz send me d notes ASAP!!!
+OMG!!! that was crazzzyyyy 🤯
+I cant beleive this happend 😭
+Lol 😂 that was funny af
+Wht r u up to rn??
+Thx for ur help 👍
+I’m sooo tired 😴
+Dis is not gud 😒
+brb, going out 🚶‍♂️
+Idk what to do 🤷‍♂️
+This place is lit 🔥🔥
+U gotta try this!!! 😋
+Hav a gr8 day 😊
+Soo many ppl here 😵
+Cant waittt for the trip ✈️
+Why r u like this??? 😤
+
+Issues Identified -
+Slang: bro, lol, af, idk, brb
+Emojis: 😂 😍 😴 🔥
+Typos: beleive, happend, amazng
+Short forms: u, r, tmrw, plz
+Repeated letters: sooo, heyyy, waittt
+
+Preprocessing Needed -
+1) Convert to lowercase
+→ "Heyyy" → "heyyy"
+2) Remove emojis
+→ 😂, ❤️ removed
+3) Correct spelling
+→ "beleive" → "believe"
+4) Expand slang/short forms
+→ "u" → "you", "idk" → "I don’t know"
+5) Remove extra letters
+→ "sooo" → "so"
+6) Remove punctuation if needed
+→ "!!!" → ""
